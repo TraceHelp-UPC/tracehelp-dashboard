@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 17,
+  "boxShadow": "none",
+  "defaultOptionValue": "\"\"",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": false,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "kdshselcse",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Estado (opcional)",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onOptionChange": "",
+  "optionLabel": "label",
+  "optionValue": "value",
+  "parentColumnSpace": 19.8125,
+  "parentId": "dshcvcsv01",
+  "parentRowSpace": 10,
+  "placeholderText": "Seleccionar",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 31,
+  "serverSideFiltering": false,
+  "sourceData": "{{ [{\"label\": \"Todos\", \"value\": \"\"}, {\"label\": \"OPEN\", \"value\": \"OPEN\"}, {\"label\": \"SELF_SERVICE_PROPOSED\", \"value\": \"SELF_SERVICE_PROPOSED\"}, {\"label\": \"PENDING_ASSIGNMENT\", \"value\": \"PENDING_ASSIGNMENT\"}, {\"label\": \"ASSIGNED_L1\", \"value\": \"ASSIGNED_L1\"}, {\"label\": \"ESCALATED_L2\", \"value\": \"ESCALATED_L2\"}, {\"label\": \"RESOLVED\", \"value\": \"RESOLVED\"}, {\"label\": \"CLOSED\", \"value\": \"CLOSED\"}, {\"label\": \"REOPENED\", \"value\": \"REOPENED\"}] }}",
+  "topRow": 10,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "dshselcse1",
+  "widgetName": "SelectExportEstado"
+}

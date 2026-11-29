@@ -52,6 +52,18 @@
     {
       "id": "Usuarios y Roles",
       "isDefault": false
+    },
+    {
+      "id": "Parametros RAG",
+      "isDefault": false
+    },
+    {
+      "id": "Auditoria y Brechas",
+      "isDefault": false
+    },
+    {
+      "id": "Dashboard ejecutivo",
+      "isDefault": false
     }
   ],
   "unpublishedAppLayout": {
