@@ -38,7 +38,7 @@
   "text": "TASA DE DEFLEXIÓN",
   "textAlign": "LEFT",
   "textColor": "#64748B",
-  "topRow": 1,
+  "topRow": 0,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 125,
+  "bottomRow": 131,
   "boxShadow": "none",
   "buttonColor": "#0B192C",
   "buttonVariant": "PRIMARY",
@@ -37,7 +37,7 @@
   "responsiveBehavior": "hug",
   "rightColumn": 61,
   "text": "Cerrar sesión",
-  "topRow": 121,
+  "topRow": 127,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "qv1efjia1m",
