@@ -3,15 +3,18 @@
   "animateLoading": true,
   "autoFocus": false,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 16,
+  "bottomRow": 24,
   "boxShadow": "none",
-  "defaultText": "",
+  "defaultText": "{{ Hitl.motivoEscalarInicial() }}",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "defaultText"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
@@ -23,7 +26,7 @@
   "isRequired": true,
   "isVisible": true,
   "key": "in_inescl1001",
-  "label": "Motivo (obligatorio)",
+  "label": "Motivo del escalamiento (5–500 caracteres)",
   "labelAlignment": "left",
   "labelPosition": "Top",
   "labelStyle": "",
@@ -38,20 +41,21 @@
   "mobileRightColumn": 26,
   "mobileTopRow": 6,
   "needsErrorInfo": false,
-  "originalBottomRow": 16,
-  "originalTopRow": 6,
+  "originalBottomRow": 24,
+  "originalTopRow": 14,
   "parentColumnSpace": 6.9375,
   "parentId": "cvescl1001",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "resetOnSubmit": true,
   "responsiveBehavior": "fill",
-  "rightColumn": 60,
+  "rightColumn": 62,
   "shouldAllowAutofill": false,
   "showStepArrows": false,
-  "topRow": 6,
+  "topRow": 14,
   "type": "INPUT_WIDGET_V2",
   "version": 2,
   "widgetId": "inescl1001",
-  "widgetName": "InputMotivoEscalar"
+  "widgetName": "InputMotivoEscalar",
+  "maxChars": 500
 }

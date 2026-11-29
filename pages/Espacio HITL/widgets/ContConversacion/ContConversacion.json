@@ -4,7 +4,7 @@
   "borderColor": "#E2E8F0",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 147,
+  "bottomRow": 165,
   "boxShadow": "none",
   "children": [
     {
@@ -71,7 +71,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 63,
   "shouldScrollContents": true,
-  "topRow": 94,
+  "topRow": 112,
   "type": "CONTAINER_WIDGET",
   "version": 1,
   "widgetId": "h5q5564ez9",

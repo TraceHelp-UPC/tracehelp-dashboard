@@ -8,7 +8,7 @@
       "encodeParamsToggle": true,
       "jsArguments": [
         {
-          "name": "permiso"
+          "name": "disponible"
         }
       ],
       "paginationType": "NONE",

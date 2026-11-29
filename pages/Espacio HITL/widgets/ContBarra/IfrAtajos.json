@@ -1,0 +1,48 @@
+{
+  "animateLoading": true,
+  "borderColor": "#E2E8F0",
+  "borderOpacity": 100,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": 1,
+  "bottomRow": 10,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "srcDoc"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onMessageReceived"
+    }
+  ],
+  "isLoading": false,
+  "isVisible": true,
+  "key": "kifratajo0",
+  "leftColumn": 1,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 1,
+  "parentId": "v0ufouf7bf",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 41,
+  "source": "",
+  "srcDoc": "{{ Hitl.atajosHtml() }}",
+  "title": "Atajos de teclado",
+  "topRow": 6,
+  "type": "IFRAME_WIDGET",
+  "version": 1,
+  "widgetId": "ifratajo01",
+  "widgetName": "IfrAtajos",
+  "dynamicPropertyPathList": [
+    {
+      "key": "onMessageReceived"
+    }
+  ],
+  "onMessageReceived": "{{ Hitl.manejarAtajo(IfrAtajos.message) }}"
+}

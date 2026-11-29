@@ -5,7 +5,7 @@
   "borderColor": "#E2E8F0",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": 1,
-  "bottomRow": 29,
+  "bottomRow": 28,
   "boxShadow": "none",
   "children": [
     {
@@ -144,6 +144,51 @@
       "version": 1,
       "widgetId": "taaiqvvxiy",
       "widgetName": "Canvas3"
+    },
+    {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "bottomRow": 40,
+      "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+      "canExtend": false,
+      "containerStyle": "none",
+      "detachFromLayout": true,
+      "dynamicBindingPathList": [
+        {
+          "key": "borderRadius"
+        },
+        {
+          "key": "boxShadow"
+        }
+      ],
+      "dynamicHeight": "AUTO_HEIGHT",
+      "dynamicTriggerPathList": [],
+      "flexLayers": [],
+      "isLoading": false,
+      "isVisible": true,
+      "key": "kaltacert4",
+      "leftColumn": 0,
+      "maxDynamicHeight": 9000,
+      "minDynamicHeight": 4,
+      "minHeight": 190,
+      "minWidth": 450,
+      "mobileBottomRow": 191,
+      "mobileLeftColumn": 0,
+      "mobileRightColumn": 469.125,
+      "mobileTopRow": 1,
+      "needsErrorInfo": false,
+      "parentColumnSpace": 1,
+      "parentId": "l1cu2z59rw",
+      "parentRowSpace": 1,
+      "renderMode": "CANVAS",
+      "responsiveBehavior": "fill",
+      "rightColumn": 469.125,
+      "tabId": "tab_alta_certeza",
+      "tabName": "Alta certeza",
+      "topRow": 1,
+      "type": "CANVAS_WIDGET",
+      "version": 1,
+      "widgetId": "cvsaltcrt4",
+      "widgetName": "CanvasAltaCerteza"
     }
   ],
   "defaultTab": "Mi cola",
@@ -182,7 +227,7 @@
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 40,
+  "rightColumn": 63,
   "shouldScrollContents": true,
   "shouldShowTabs": true,
   "tabsObj": {
@@ -208,6 +253,14 @@
       "isVisible": true,
       "label": "Escalados",
       "widgetId": "taaiqvvxiy"
+    },
+    "tab_alta_certeza": {
+      "id": "tab_alta_certeza",
+      "index": 3,
+      "isVisible": true,
+      "label": "Alta certeza",
+      "positioning": "vertical",
+      "widgetId": "cvsaltcrt4"
     }
   },
   "topRow": 23,

@@ -4,7 +4,7 @@
   "borderColor": "#E2E8F0",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 83,
+  "bottomRow": 85,
   "boxShadow": "none",
   "children": [
     {
@@ -75,7 +75,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 27,
   "shouldScrollContents": true,
-  "topRow": 27,
+  "topRow": 29,
   "type": "CONTAINER_WIDGET",
   "version": 1,
   "widgetId": "tgpgtavbrn",
