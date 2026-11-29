@@ -1,0 +1,74 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "autoFocus": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 26,
+  "boxShadow": "none",
+  "defaultText": "{{ appsmith.store.rulesDraft?.sla_hours?.MEDIUM ?? GetRulesQuery.data?.sla_hours?.MEDIUM ?? 24 }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultText"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "minNum"
+    },
+    {
+      "key": "maxNum"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "iconAlign": "left",
+  "inputType": "NUMBER",
+  "isDisabled": "{{ !ParametrosRag.puedeEditar() }}",
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "kprginpslm",
+  "label": "SLA MEDIUM (h)",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelStyle": "",
+  "labelTextColor": "#2563EB",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onSubmit": "",
+  "onTextChanged": "",
+  "parentColumnSpace": 19.8125,
+  "parentId": "prgrugcvs1",
+  "parentRowSpace": 10,
+  "placeholderText": "",
+  "renderMode": "CANVAS",
+  "resetOnSubmit": false,
+  "responsiveBehavior": "fill",
+  "rightColumn": 31,
+  "shouldAllowAutofill": false,
+  "showStepArrows": true,
+  "topRow": 19,
+  "type": "INPUT_WIDGET_V2",
+  "version": 2,
+  "widgetId": "prginpslm1",
+  "widgetName": "InputSlaMedium",
+  "minNum": "{{ GetRulesQuery.data?.limits?.sla_hours?.min ?? 1 }}",
+  "maxNum": "{{ GetRulesQuery.data?.limits?.sla_hours?.max ?? 720 }}"
+}

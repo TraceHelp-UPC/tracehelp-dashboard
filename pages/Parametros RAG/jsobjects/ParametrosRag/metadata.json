@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6aebd3a008bd09fa65dae856_c713a6e1-74ea-468d-9eec-0ac353c0d679",
+  "id": "Parametros RAG_ParametrosRag",
+  "unpublishedCollection": {
+    "name": "ParametrosRag",
+    "pageId": "Parametros RAG",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "guardandoRag",
+        "value": "false"
+      },
+      {
+        "name": "guardandoReglas",
+        "value": "false"
+      }
+    ]
+  }
+}

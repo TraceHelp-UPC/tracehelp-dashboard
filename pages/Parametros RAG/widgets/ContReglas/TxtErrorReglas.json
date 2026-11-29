@@ -1,0 +1,58 @@
+{
+  "animateLoading": true,
+  "backgroundColor": "#FEE2E2",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 58,
+  "dynamicBindingPathList": [
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "text"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "0.8125rem",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": "{{ Boolean(ParametrosRag.errorReglas()) }}",
+  "key": "kprgerrreg",
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "overflow": "NONE",
+  "parentColumnSpace": 19.8125,
+  "parentId": "prgrugcvs1",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 62,
+  "shouldTruncate": false,
+  "text": "{{ ParametrosRag.errorReglas() }}",
+  "textAlign": "LEFT",
+  "textColor": "#DC2626",
+  "topRow": 53,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "prgerrreg1",
+  "widgetName": "TxtErrorReglas",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    }
+  ]
+}

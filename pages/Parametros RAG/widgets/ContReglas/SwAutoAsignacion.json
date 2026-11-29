@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignWidget": "LEFT",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 36,
+  "defaultSwitchState": "{{ appsmith.store.rulesDraft?.auto_assignment_enabled ?? GetRulesQuery.data?.auto_assignment_enabled ?? true }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultSwitchState"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "defaultSwitchState"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "inputType": "SWITCH",
+  "isDirty": false,
+  "isDisabled": "{{ !ParametrosRag.puedeEditar() }}",
+  "isLoading": false,
+  "isSwitchedOn": false,
+  "isVisible": true,
+  "key": "kprgswasig",
+  "label": "Asignación automática por carga de trabajo",
+  "labelPosition": "Left",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onChange": "",
+  "parentColumnSpace": 19.8125,
+  "parentId": "prgrugcvs1",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 62,
+  "topRow": 31,
+  "type": "SWITCH_WIDGET",
+  "version": 1,
+  "widgetId": "prgswasig1",
+  "widgetName": "SwAutoAsignacion"
+}

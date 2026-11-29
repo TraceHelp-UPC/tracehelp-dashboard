@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6aebd3a008bd09fa65dae856_97b2ce1a-b2d0-469a-be1e-35658bf88944",
+  "id": "Parametros RAG_Sesion",
+  "unpublishedCollection": {
+    "name": "Sesion",
+    "pageId": "Parametros RAG",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "ROL_DE_ESTA_APP",
+        "value": "'DASHBOARD'"
+      }
+    ]
+  }
+}
