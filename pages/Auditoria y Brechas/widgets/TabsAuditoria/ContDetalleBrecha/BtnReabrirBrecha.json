@@ -1,0 +1,60 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 48,
+  "boxShadow": "none",
+  "buttonColor": "#F59E0B",
+  "buttonVariant": "SECONDARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{ ActualizarBrechaQuery.isLoading }}",
+  "isLoading": false,
+  "isVisible": "{{ AuditoriaBrechas.puedeEditarKb() }}",
+  "key": "kaudbtrea0",
+  "leftColumn": 43,
+  "minWidth": 120,
+  "needsErrorInfo": false,
+  "onClick": "{{ AuditoriaBrechas.actualizarEstadoBrecha('OPEN') }}",
+  "parentColumnSpace": 19.8125,
+  "parentId": "cvdetbrc01",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 62,
+  "text": "Reabrir",
+  "topRow": 43,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "audbtrea01",
+  "widgetName": "BtnReabrirBrecha"
+}

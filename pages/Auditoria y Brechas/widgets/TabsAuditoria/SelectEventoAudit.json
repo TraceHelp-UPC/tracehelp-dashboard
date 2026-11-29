@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 8,
+  "boxShadow": "none",
+  "defaultOptionValue": "\"\"",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "kaudselev0",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Tipo de evento",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 25,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onOptionChange": "",
+  "optionLabel": "label",
+  "optionValue": "value",
+  "parentColumnSpace": 19.8125,
+  "parentId": "cvaudbit01",
+  "parentRowSpace": 10,
+  "placeholderText": "Seleccionar",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 40,
+  "serverSideFiltering": false,
+  "sourceData": "{{ [{\"label\": \"Todos\", \"value\": \"\"}, {\"label\": \"TicketRegistered\", \"value\": \"TicketRegistered\"}, {\"label\": \"TicketStatusChanged\", \"value\": \"TicketStatusChanged\"}, {\"label\": \"TicketAssigned\", \"value\": \"TicketAssigned\"}, {\"label\": \"TicketEscalated\", \"value\": \"TicketEscalated\"}, {\"label\": \"TicketReturnedToL1\", \"value\": \"TicketReturnedToL1\"}, {\"label\": \"TicketClaimedBySpecialist\", \"value\": \"TicketClaimedBySpecialist\"}, {\"label\": \"TicketClaimReleased\", \"value\": \"TicketClaimReleased\"}, {\"label\": \"EscalatedTicketResolved\", \"value\": \"EscalatedTicketResolved\"}, {\"label\": \"AiResolutionReviewed\", \"value\": \"AiResolutionReviewed\"}, {\"label\": \"LowConfidenceAlertRaised\", \"value\": \"LowConfidenceAlertRaised\"}, {\"label\": \"ConfigurationChanged\", \"value\": \"ConfigurationChanged\"}, {\"label\": \"KnowledgeGapDetected\", \"value\": \"KnowledgeGapDetected\"}, {\"label\": \"ReportExported\", \"value\": \"ReportExported\"}, {\"label\": \"TechnicalDocumentUploaded\", \"value\": \"TechnicalDocumentUploaded\"}] }}",
+  "topRow": 1,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "audselev01",
+  "widgetName": "SelectEventoAudit"
+}

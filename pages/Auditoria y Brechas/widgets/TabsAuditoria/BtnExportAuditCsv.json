@@ -1,0 +1,56 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 13,
+  "boxShadow": "none",
+  "buttonColor": "#0B192C",
+  "buttonVariant": "SECONDARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{ ExportarAuditoriaQuery.isLoading }}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "kaudbtexc0",
+  "leftColumn": 42,
+  "minWidth": 120,
+  "needsErrorInfo": false,
+  "onClick": "{{ AuditoriaBrechas.exportarAuditoria('csv') }}",
+  "parentColumnSpace": 19.8125,
+  "parentId": "cvaudbit01",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 52,
+  "text": "Exportar CSV",
+  "topRow": 9,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "audbtexc01",
+  "widgetName": "BtnExportAuditCsv",
+  "iconAlign": "left",
+  "iconName": "download"
+}

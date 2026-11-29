@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6aebd3a008bd09fa65dae856_4c06c8be-441e-4a16-a00b-6b10acfefbe4",
+  "id": "Auditoria y Brechas_AuditoriaBrechas",
+  "unpublishedCollection": {
+    "name": "AuditoriaBrechas",
+    "pageId": "Auditoria y Brechas",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "guardandoBrecha",
+        "value": "false"
+      }
+    ]
+  }
+}
