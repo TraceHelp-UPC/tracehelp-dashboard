@@ -42,7 +42,7 @@
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
   "rightColumn": 10,
-  "text": "← Volver a Mesa de ayuda",
+  "text": "← Volver",
   "topRow": 1,
   "type": "BUTTON_WIDGET",
   "version": 1,

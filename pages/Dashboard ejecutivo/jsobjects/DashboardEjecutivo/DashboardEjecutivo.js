@@ -305,7 +305,7 @@ export default {
 
     const labelEvery = Math.max(1, Math.ceil(trend.length / 8));
     const xLabels = trend.map((p, i) => {
-      if (i % labelEvery !== 0 && i !== trend.length - 1) return '';
+      if ((i % labelEvery !== 0 || i >= trend.length - 2) && i !== trend.length - 1) return '';
       return `<text x="${px(i).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10" fill="#64748B">${String(p.date || '').slice(5)}</text>`;
     }).join('');
 

@@ -40,7 +40,7 @@
   "isRequired": true,
   "isVisible": true,
   "key": "kprginpcls",
-  "label": "Cerrar automáticamente los tickets resueltos tras N horas sin confirmación (1–720)",
+  "label": "Cierre automático de resueltos sin confirmar (horas, 1–720)",
   "labelAlignment": "left",
   "labelPosition": "Top",
   "labelStyle": "",

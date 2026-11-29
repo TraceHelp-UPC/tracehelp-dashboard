@@ -210,7 +210,7 @@ export default {
     if (!t) return [];
     const fecha = f => new Date(f).toLocaleString('es-PE', { dateStyle: 'short', timeStyle: 'short' });
     const eventos = [{ _orden: t.created_at, Fecha: fecha(t.created_at), Quién: t.reporter_name || 'Colaborador', Evento: 'Registró el incidente' }];
-    if (d) {
+    if (d && d.created_at) {
       eventos.push({ _orden: d.created_at, Fecha: fecha(d.created_at), Quién: 'Triaje automático', Evento: `Diagnóstico: ${d.outcome} (${d.confidence_level || 'sin evaluación'})` });
       if (d.review) {
         const nota = d.review.rejection_reason ? `: ${d.review.rejection_reason}` : '';
@@ -722,6 +722,7 @@ export default {
   // ---------- Acciones HITL + T112 (Aprobar y siguiente + Atajos A/E/L/N)
   puede(accion) {
     if (this.esEscaladoDeOtro()) return false;
+    if (this.esEscalado() && !this.puedeResolverL2()) return false;
     return (DiagnosticoQuery.data?.allowed_actions || []).includes(accion);
   },
 

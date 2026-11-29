@@ -32,7 +32,7 @@
   "isLoading": false,
   "isVisible": true,
   "key": "kdshbtexp0",
-  "leftColumn": 58,
+  "leftColumn": 57,
   "minWidth": 120,
   "needsErrorInfo": false,
   "onClick": "{{ DashboardEjecutivo.exportarPdf() }}",

@@ -19,6 +19,12 @@ export default {
     return (appsmith.store.user?.permissions || []).includes('tickets:resolve_escalated');
   },
 
+  puedeAprobarPrevia() {
+    const st = appsmith.store.previewTicket?.status;
+    if (st === 'ESCALATED_L2') return this.puedeResolverL2();
+    return this.tienePermiso();
+  },
+
   async cambiarDisponibilidad(disponible) {
     const usuario = appsmith.store.user;
     if (!usuario || !this.puedeAtenderL1()) return;
@@ -203,6 +209,7 @@ export default {
       id: fila._id,
       code: fila.codigo,
       title: fila.asunto,
+      status: fila.estado,
       certainty: fila._certainty_num,
     });
     try {

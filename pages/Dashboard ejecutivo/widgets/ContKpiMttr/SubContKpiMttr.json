@@ -38,7 +38,7 @@
   "text": "Tiempo medio de resolución",
   "textAlign": "LEFT",
   "textColor": "#64748B",
-  "topRow": 7,
+  "topRow": 6,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

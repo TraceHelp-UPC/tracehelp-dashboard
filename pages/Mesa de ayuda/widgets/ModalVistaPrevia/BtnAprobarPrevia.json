@@ -28,7 +28,7 @@
     }
   ],
   "isDefaultClickDisabled": true,
-  "isDisabled": "{{ RevisarPreviewQuery.isLoading }}",
+  "isDisabled": "{{ RevisarPreviewQuery.isLoading || !MesaAyuda.puedeAprobarPrevia() }}",
   "isLoading": false,
   "isVisible": true,
   "key": "kbtpreva00",

@@ -4,7 +4,7 @@
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "bottomRow": 8,
   "boxShadow": "none",
-  "defaultOptionValue": "\"30\"",
+  "defaultOptionValue": "30",
   "dynamicBindingPathList": [
     {
       "key": "accentColor"
@@ -55,7 +55,7 @@
   "placeholderText": "Seleccionar",
   "renderMode": "CANVAS",
   "responsiveBehavior": "fill",
-  "rightColumn": 12,
+  "rightColumn": 11,
   "serverSideFiltering": false,
   "sourceData": "{{ [{\"label\": \"Últimos 7 días\", \"value\": \"7\"}, {\"label\": \"Últimos 30 días\", \"value\": \"30\"}, {\"label\": \"Últimos 90 días\", \"value\": \"90\"}, {\"label\": \"Personalizado\", \"value\": \"custom\"}] }}",
   "topRow": 1,

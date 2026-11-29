@@ -45,7 +45,7 @@
   "resetFormOnClick": false,
   "responsiveBehavior": "hug",
   "rightColumn": 62,
-  "text": "Restablecer valores por defecto",
+  "text": "Restablecer por defecto",
   "topRow": 59,
   "type": "BUTTON_WIDGET",
   "version": 1,
