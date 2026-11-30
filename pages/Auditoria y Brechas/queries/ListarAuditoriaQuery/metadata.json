@@ -47,7 +47,7 @@
     ],
     "name": "ListarAuditoriaQuery",
     "pageId": "Auditoria y Brechas",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

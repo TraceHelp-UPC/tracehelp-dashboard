@@ -44,7 +44,7 @@
     ],
     "name": "GetRulesQuery",
     "pageId": "Parametros RAG",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

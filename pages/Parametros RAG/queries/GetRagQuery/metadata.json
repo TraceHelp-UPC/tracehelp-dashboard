@@ -44,7 +44,7 @@
     ],
     "name": "GetRagQuery",
     "pageId": "Parametros RAG",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

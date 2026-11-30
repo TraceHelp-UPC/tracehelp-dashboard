@@ -55,7 +55,7 @@
     ],
     "name": "CrearUsuarioQuery",
     "pageId": "Usuarios y Roles",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

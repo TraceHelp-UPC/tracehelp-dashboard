@@ -47,7 +47,7 @@
     ],
     "name": "DiagnosticoPreviewQuery",
     "pageId": "Mesa de ayuda",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }
