@@ -1,0 +1,54 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignWidget": "LEFT",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 16,
+  "defaultSwitchState": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "onChange"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onChange"
+    }
+  ],
+  "inputType": "SWITCH",
+  "isDirty": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isSwitchedOn": false,
+  "isVisible": true,
+  "key": "kaudswcand",
+  "label": "Solo candidatos",
+  "labelPosition": "Left",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 22,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onChange": "{{ AuditoriaBrechas.filtrarBrechas() }}",
+  "parentColumnSpace": 19.8125,
+  "parentId": "cvaudbrc01",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 36,
+  "topRow": 12,
+  "type": "SWITCH_WIDGET",
+  "version": 1,
+  "widgetId": "audswcand1",
+  "widgetName": "SwSoloCandidatos"
+}

@@ -1,0 +1,46 @@
+{
+  "animateLoading": true,
+  "borderColor": "#E2E8F0",
+  "borderOpacity": 100,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": 1,
+  "bottomRow": 131,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "srcDoc"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isLoading": false,
+  "isVisible": "{{ DashboardEjecutivo.tieneDatos() }}",
+  "key": "kdshifrgrf",
+  "leftColumn": 12,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 1,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "source": "",
+  "srcDoc": "{{ DashboardEjecutivo.graficosHtml() }}",
+  "title": "Gráficos ejecutivos de rendimiento",
+  "topRow": 55,
+  "type": "IFRAME_WIDGET",
+  "version": 1,
+  "widgetId": "dshifrgrf1",
+  "widgetName": "IfrGraficosDash",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    }
+  ]
+}

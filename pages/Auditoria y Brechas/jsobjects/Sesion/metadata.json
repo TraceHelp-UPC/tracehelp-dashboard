@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "6aebd3a008bd09fa65dae856_a0257907-d817-4b40-932b-a8868410192c",
+  "id": "Auditoria y Brechas_Sesion",
+  "unpublishedCollection": {
+    "name": "Sesion",
+    "pageId": "Auditoria y Brechas",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "ROL_DE_ESTA_APP",
+        "value": "'DASHBOARD'"
+      }
+    ]
+  }
+}

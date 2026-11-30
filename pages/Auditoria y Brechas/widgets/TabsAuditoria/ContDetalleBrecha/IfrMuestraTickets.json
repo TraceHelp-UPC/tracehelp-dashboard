@@ -1,0 +1,48 @@
+{
+  "animateLoading": true,
+  "borderColor": "#E2E8F0",
+  "borderOpacity": 100,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": 1,
+  "bottomRow": 31,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "srcDoc"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onMessageReceived"
+    }
+  ],
+  "isLoading": false,
+  "isVisible": true,
+  "key": "kaudifrmue",
+  "leftColumn": 2,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 1,
+  "parentId": "cvdetbrc01",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 62,
+  "source": "",
+  "srcDoc": "{{ AuditoriaBrechas.muestraTicketsHtml() }}",
+  "title": "Tickets de muestra de la brecha",
+  "topRow": 5,
+  "type": "IFRAME_WIDGET",
+  "version": 1,
+  "widgetId": "audifrmue1",
+  "widgetName": "IfrMuestraTickets",
+  "dynamicPropertyPathList": [
+    {
+      "key": "onMessageReceived"
+    }
+  ],
+  "onMessageReceived": "{{ AuditoriaBrechas.verTrazabilidad(IfrMuestraTickets.message?.ticketId) }}"
+}

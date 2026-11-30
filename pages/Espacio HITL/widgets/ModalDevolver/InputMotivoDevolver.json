@@ -12,6 +12,9 @@
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "label"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
@@ -23,7 +26,7 @@
   "isRequired": true,
   "isVisible": true,
   "key": "in_indevl2002",
-  "label": "Motivo (obligatorio)",
+  "label": "{{ Hitl.esEscalado() ? 'Información requerida al analista L1 (mín. 5 caracteres)' : 'Motivo (obligatorio)' }}",
   "labelAlignment": "left",
   "labelPosition": "Top",
   "labelStyle": "",

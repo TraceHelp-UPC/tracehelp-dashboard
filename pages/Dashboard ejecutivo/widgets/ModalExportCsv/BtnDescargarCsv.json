@@ -1,0 +1,59 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 31,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": "{{ ExportTicketsCsvQuery.isLoading }}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "kdshbtcsvd",
+  "leftColumn": 32,
+  "minWidth": 120,
+  "needsErrorInfo": false,
+  "onClick": "{{ DashboardEjecutivo.exportarCsv() }}",
+  "parentColumnSpace": 19.8125,
+  "parentId": "dshcvcsv01",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 62,
+  "text": "Descargar tickets.csv",
+  "topRow": 27,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "dshbtcsvd1",
+  "widgetName": "BtnDescargarCsv",
+  "iconAlign": "left",
+  "iconName": "download"
+}

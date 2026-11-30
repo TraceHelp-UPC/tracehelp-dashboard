@@ -1,0 +1,74 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "autoFocus": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 52,
+  "boxShadow": "none",
+  "defaultText": "{{ appsmith.store.rulesDraft?.auto_close_resolved_hours ?? GetRulesQuery.data?.auto_close_resolved_hours ?? 72 }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultText"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "minNum"
+    },
+    {
+      "key": "maxNum"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "iconAlign": "left",
+  "inputType": "NUMBER",
+  "isDisabled": "{{ !ParametrosRag.puedeEditar() }}",
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "kprginpcls",
+  "label": "Cierre automático de resueltos sin confirmar (horas, 1–720)",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelStyle": "",
+  "labelTextColor": "#0F172A",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onSubmit": "",
+  "onTextChanged": "",
+  "parentColumnSpace": 19.8125,
+  "parentId": "prgrugcvs1",
+  "parentRowSpace": 10,
+  "placeholderText": "",
+  "renderMode": "CANVAS",
+  "resetOnSubmit": false,
+  "responsiveBehavior": "fill",
+  "rightColumn": 62,
+  "shouldAllowAutofill": false,
+  "showStepArrows": true,
+  "topRow": 45,
+  "type": "INPUT_WIDGET_V2",
+  "version": 2,
+  "widgetId": "prginpcls1",
+  "widgetName": "InputCierreAuto",
+  "minNum": "{{ GetRulesQuery.data?.limits?.auto_close_resolved_hours?.min ?? 1 }}",
+  "maxNum": "{{ GetRulesQuery.data?.limits?.auto_close_resolved_hours?.max ?? 720 }}"
+}

@@ -9,7 +9,7 @@
     "variables": [
       {
         "name": "PESTANAS",
-        "value": "{\n  'Mi cola': 'mine',\n  'Pendientes de asignación': 'unassigned',\n  'Escalados': 'escalated'\n}"
+        "value": "{\n  'Mi cola': 'mine',\n  'Pendientes de asignación': 'unassigned',\n  'Escalados': 'escalated',\n  'Alta certeza': 'high_certainty'\n}"
       },
       {
         "name": "ID_REFRESCO",

@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignWidget": "LEFT",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 46,
+  "defaultSwitchState": "{{ appsmith.store.ragDraft?.strict_grounding ?? GetRagQuery.data?.strict_grounding ?? true }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultSwitchState"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "defaultSwitchState"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "inputType": "SWITCH",
+  "isDirty": false,
+  "isDisabled": "{{ !ParametrosRag.puedeEditar() }}",
+  "isLoading": false,
+  "isSwitchedOn": false,
+  "isVisible": true,
+  "key": "kprgswgrnd",
+  "label": "Grounding estricto (citas obligatorias)",
+  "labelPosition": "Left",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 2,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onChange": "",
+  "parentColumnSpace": 19.8125,
+  "parentId": "prgragcvs1",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 62,
+  "topRow": 41,
+  "type": "SWITCH_WIDGET",
+  "version": 1,
+  "widgetId": "prgswgrnd1",
+  "widgetName": "SwStrictGrounding"
+}

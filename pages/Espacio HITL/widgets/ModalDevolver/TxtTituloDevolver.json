@@ -11,6 +11,9 @@
     },
     {
       "key": "borderRadius"
+    },
+    {
+      "key": "text"
     }
   ],
   "dynamicHeight": "AUTO_HEIGHT",
@@ -36,7 +39,7 @@
   "responsiveBehavior": "fill",
   "rightColumn": 55,
   "shouldTruncate": false,
-  "text": "Devolver ticket",
+  "text": "{{ Hitl.esEscalado() ? 'Devolver ticket a Soporte Nivel 1' : 'Devolver ticket a la cola' }}",
   "textAlign": "LEFT",
   "textColor": "#231F20",
   "topRow": 1,

@@ -1,0 +1,38 @@
+{
+  "animateLoading": true,
+  "borderColor": "#E2E8F0",
+  "borderOpacity": 100,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": 1,
+  "bottomRow": 47,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "srcDoc"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isLoading": false,
+  "isVisible": true,
+  "key": "kaudifrtrz",
+  "leftColumn": 2,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "parentColumnSpace": 1,
+  "parentId": "audcvtrz01",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 62,
+  "source": "",
+  "srcDoc": "{{ AuditoriaBrechas.trazabilidadHtml() }}",
+  "title": "Trazabilidad del ticket",
+  "topRow": 6,
+  "type": "IFRAME_WIDGET",
+  "version": 1,
+  "widgetId": "audifrtrz1",
+  "widgetName": "IfrTrazabilidad"
+}

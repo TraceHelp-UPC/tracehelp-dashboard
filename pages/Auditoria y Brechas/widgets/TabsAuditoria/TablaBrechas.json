@@ -1,0 +1,510 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "autoHeightRowCount": 10,
+  "borderColor": "#E2E8F0",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 69,
+  "boxShadow": "none",
+  "cachedTableData": {},
+  "canFreezeColumn": true,
+  "childStylesheet": {
+    "button": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "editActions": {
+      "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "iconButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "menuButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "menuColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "columnOrder": [
+    "_id",
+    "_is_candidate",
+    "_status",
+    "tema",
+    "consultas",
+    "similitud",
+    "ultima",
+    "estado",
+    "candidato"
+  ],
+  "columnWidthMap": {},
+  "customIsLoading": true,
+  "customIsLoadingValue": "{{ ListarBrechasQuery.isLoading }}",
+  "defaultPageSize": 0,
+  "defaultSelectedRowIndex": 0,
+  "defaultSelectedRowIndices": [
+    0
+  ],
+  "delimiter": ",",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "totalRecordsCount"
+    },
+    {
+      "key": "customIsLoadingValue"
+    },
+    {
+      "key": "primaryColumns._id.computedValue"
+    },
+    {
+      "key": "primaryColumns._is_candidate.computedValue"
+    },
+    {
+      "key": "primaryColumns._status.computedValue"
+    },
+    {
+      "key": "primaryColumns.tema.computedValue"
+    },
+    {
+      "key": "primaryColumns.tema.cellBackground"
+    },
+    {
+      "key": "primaryColumns.consultas.computedValue"
+    },
+    {
+      "key": "primaryColumns.consultas.cellBackground"
+    },
+    {
+      "key": "primaryColumns.similitud.computedValue"
+    },
+    {
+      "key": "primaryColumns.similitud.cellBackground"
+    },
+    {
+      "key": "primaryColumns.ultima.computedValue"
+    },
+    {
+      "key": "primaryColumns.ultima.cellBackground"
+    },
+    {
+      "key": "primaryColumns.estado.computedValue"
+    },
+    {
+      "key": "primaryColumns.estado.textColor"
+    },
+    {
+      "key": "primaryColumns.estado.cellBackground"
+    },
+    {
+      "key": "primaryColumns.candidato.computedValue"
+    },
+    {
+      "key": "primaryColumns.candidato.cellBackground"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "onPageChange"
+    },
+    {
+      "key": "primaryColumns.tema.cellBackground"
+    },
+    {
+      "key": "primaryColumns.consultas.cellBackground"
+    },
+    {
+      "key": "primaryColumns.similitud.cellBackground"
+    },
+    {
+      "key": "primaryColumns.ultima.cellBackground"
+    },
+    {
+      "key": "primaryColumns.estado.textColor"
+    },
+    {
+      "key": "primaryColumns.estado.cellBackground"
+    },
+    {
+      "key": "primaryColumns.candidato.cellBackground"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onPageChange"
+    }
+  ],
+  "enableClientSideSearch": true,
+  "endOfData": false,
+  "flexVerticalAlignment": "start",
+  "horizontalAlignment": "LEFT",
+  "inlineEditingSaveOption": "ROW_LEVEL",
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": false,
+  "isVisibleFilters": false,
+  "isVisiblePagination": true,
+  "isVisibleSearch": false,
+  "key": "kaudtblbrc",
+  "label": "Data",
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "needsErrorInfo": false,
+  "onPageChange": "{{ AuditoriaBrechas.cargarBrechas() }}",
+  "onRowSelected": "",
+  "parentColumnSpace": 19.8125,
+  "parentId": "cvaudbrc01",
+  "parentRowSpace": 10,
+  "primaryColumns": {
+    "_id": {
+      "alias": "_id",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"_id\"])) : _id })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "_id",
+      "index": 0,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "_id",
+      "notation": "standard",
+      "originalId": "_id",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "_is_candidate": {
+      "alias": "_is_candidate",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"_is_candidate\"])) : _is_candidate })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "_is_candidate",
+      "index": 1,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "_is_candidate",
+      "notation": "standard",
+      "originalId": "_is_candidate",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "_status": {
+      "alias": "_status",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"_status\"])) : _status })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "_status",
+      "index": 2,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "_status",
+      "notation": "standard",
+      "originalId": "_status",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "tema": {
+      "alias": "tema",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => (currentRow._is_candidate === 'SI' && currentRow._status === 'OPEN' ? '#FEF3C7' : '')) : '' })()}}",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"tema\"])) : tema })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "BOLD",
+      "horizontalAlignment": "LEFT",
+      "id": "tema",
+      "index": 3,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Tema",
+      "notation": "standard",
+      "originalId": "tema",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 195
+    },
+    "consultas": {
+      "alias": "consultas",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => (currentRow._is_candidate === 'SI' && currentRow._status === 'OPEN' ? '#FEF3C7' : '')) : '' })()}}",
+      "columnType": "number",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"consultas\"])) : consultas })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "BOLD",
+      "horizontalAlignment": "LEFT",
+      "id": "consultas",
+      "index": 4,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Consultas",
+      "notation": "standard",
+      "originalId": "consultas",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 85
+    },
+    "similitud": {
+      "alias": "similitud",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => (currentRow._is_candidate === 'SI' && currentRow._status === 'OPEN' ? '#FEF3C7' : '')) : '' })()}}",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"similitud\"])) : similitud })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "similitud",
+      "index": 5,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Similitud prom.",
+      "notation": "standard",
+      "originalId": "similitud",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 105
+    },
+    "ultima": {
+      "alias": "ultima",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => (currentRow._is_candidate === 'SI' && currentRow._status === 'OPEN' ? '#FEF3C7' : '')) : '' })()}}",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"ultima\"])) : ultima })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "LEFT",
+      "id": "ultima",
+      "index": 6,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Última consulta",
+      "notation": "standard",
+      "originalId": "ultima",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 125
+    },
+    "estado": {
+      "alias": "estado",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => (currentRow._is_candidate === 'SI' && currentRow._status === 'OPEN' ? '#FEF3C7' : '')) : '' })()}}",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"estado\"])) : estado })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "BOLD",
+      "horizontalAlignment": "LEFT",
+      "id": "estado",
+      "index": 7,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Estado",
+      "notation": "standard",
+      "originalId": "estado",
+      "sticky": "",
+      "textColor": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => ({OPEN: '#B45309', DOCUMENTED: '#10B981', DISMISSED: '#64748B'}[currentRow._status] || '#64748B')) : '#64748B' })()}}",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 110
+    },
+    "candidato": {
+      "alias": "candidato",
+      "allowCellWrapping": false,
+      "allowHeaderWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow) => (currentRow._is_candidate === 'SI' && currentRow._status === 'OPEN' ? '#FEF3C7' : '')) : '' })()}}",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = TablaBrechas.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"candidato\"])) : candidato })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "BOLD",
+      "horizontalAlignment": "LEFT",
+      "id": "candidato",
+      "index": 8,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Candidato",
+      "notation": "standard",
+      "originalId": "candidato",
+      "sticky": "",
+      "textColor": "#D97706",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 105
+    }
+  },
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 39,
+  "searchKey": "",
+  "serverSidePaginationEnabled": true,
+  "tableData": "{{ AuditoriaBrechas.filasBrechas() }}",
+  "textSize": "0.875rem",
+  "topRow": 18,
+  "totalRecordsCount": "{{ ListarBrechasQuery.data?.total || 0 }}",
+  "type": "TABLE_WIDGET_V2",
+  "version": 2,
+  "verticalAlignment": "CENTER",
+  "widgetId": "audtblbrc1",
+  "widgetName": "TablaBrechas"
+}

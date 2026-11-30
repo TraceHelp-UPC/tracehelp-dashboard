@@ -35,7 +35,7 @@
   "leftColumn": 31,
   "minWidth": 120,
   "needsErrorInfo": false,
-  "onClick": "{{Hitl.resolverDirecto()}}",
+  "onClick": "{{Hitl.abrirResolver()}}",
   "parentColumnSpace": 19.546875,
   "parentId": "994jmfxe4r",
   "parentRowSpace": 10,
